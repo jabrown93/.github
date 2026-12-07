@@ -16,7 +16,7 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     container:
-      image: renovate/renovate:45.17.1@sha256:036709d766e66f91e64e20dceea946bcdfc80db3236c19efadaa3ff4cfb40194
+      image: renovate/renovate:45.19.1@sha256:c035f16b5820f039e247062d441394e6d4fc3f9ee666a038ca9fddba2fe9af40
       # Renovate image's unprivileged user cannot write runner command files.
       options: --user root
     steps:
